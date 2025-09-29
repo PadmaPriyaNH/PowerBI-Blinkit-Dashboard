@@ -1,0 +1,38 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# OneDrive / temporary artifacts
+~$*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.lnk
+
+# Logs
+*.log
+
+# Power BI temporary/restore files
+*.pbix.RESTORE
+*.pbit.RESTORE
+
+# Office temporary files
+~$*.xlsx
+~$*.xlsm
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# Python, Node, etc. (not used here, but safe to ignore common cache)
+__pycache__/
+node_modules/
+.npm/
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
